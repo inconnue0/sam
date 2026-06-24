@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Samuel Jude Sendzi — Chef de Projet Digital & Consultant SI — Brazzaville, Congo">
+  <title>Samuel Jude Sendzi — Chef de Projet Digital & Consultant SI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Progress reading bar -->
+<div id="progress-bar"></div>
+
+<!-- Cursor glow (desktop only) -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">SJS</a>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about"      data-fr="À Propos"    data-en="About">À Propos</a></li>
+    <li><a href="#skills"     data-fr="Compétences" data-en="Skills">Compétences</a></li>
+    <li><a href="#experience" data-fr="Expérience"  data-en="Experience">Expérience</a></li>
+    <li><a href="#projects"   data-fr="Projets"     data-en="Projects">Projets</a></li>
+    <li><a href="#tools"      data-fr="Outils"      data-en="Tools">Outils</a></li>
+    <li><a href="#contact"    data-fr="Contact"     data-en="Contact">Contact</a></li>
+    <li>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn"        data-lang="en">EN</button>
+      </div>
+    </li>
+  </ul>
+
+  <!-- Hamburger -->
+  <div class="nav-hamburger" id="hamburger" aria-label="Menu" role="button" tabindex="0">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile drawer -->
+<div class="nav-drawer" id="navDrawer">
+  <a href="#about"      data-fr="À Propos"    data-en="About">À Propos</a>
+  <a href="#skills"     data-fr="Compétences" data-en="Skills">Compétences</a>
+  <a href="#experience" data-fr="Expérience"  data-en="Experience">Expérience</a>
+  <a href="#projects"   data-fr="Projets"     data-en="Projects">Projets</a>
+  <a href="#tools"      data-fr="Outils"      data-en="Tools">Outils</a>
+  <a href="#contact"    data-fr="Contact"     data-en="Contact">Contact</a>
+  <div class="lang-switch" style="width:fit-content">
+    <button class="lang-btn active" data-lang="fr">FR</button>
+    <button class="lang-btn"        data-lang="en">EN</button>
+  </div>
+</div>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section id="hero">
+  <!-- Background elements -->
+  <div class="hero-bg"></div>
+  <div class="hero-grid" id="heroGrid"></div>
+
+  <!-- Left: content -->
+  <div class="hero-content">
+    <p class="hero-eyebrow" data-fr="Brazzaville, Congo — Cabinet CEIPI" data-en="Brazzaville, Congo — CEIPI Firm">
+      Brazzaville, Congo — Cabinet CEIPI
+    </p>
+
+    <h1 class="hero-name">
+      Samuel<br>
+      <span class="gold">Jude Sendzi</span>
+    </h1>
+
+    <p class="hero-title" data-fr="Chef de Projet Digital &amp; Consultant SI" data-en="Digital Project Manager &amp; IS Consultant">
+      Chef de Projet Digital &amp; Consultant SI
+    </p>
+    <p class="hero-degree" data-fr="Ingénieur en Systèmes Numériques · Master — Université Inter-États Cameroun-Congo" data-en="Digital Systems Engineer · MSc — Inter-State University Cameroon-Congo">
+      Ingénieur en Systèmes Numériques · Master — Université Inter-États Cameroun-Congo
+    </p>
+
+    <p class="hero-tagline" id="typewriterEl" aria-label="Building Africa's digital future, one system at a time."></p>
+
+    <div class="hero-ctas">
+      <a href="#projects" class="btn-primary">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+        </svg>
+        <span data-fr="Voir mes projets" data-en="View my work">Voir mes projets</span>
+      </a>
+      <a href="#contact" class="btn-outline">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+          <polyline points="22,6 12,13 2,6"/>
+        </svg>
+        <span data-fr="Me contacter" data-en="Contact me">Me contacter</span>
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num" data-count="9" data-suffix="+">0+</span>
+        <span class="stat-label" data-fr="Projets livrés" data-en="Projects delivered">Projets livrés</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="3" data-suffix="">0</span>
+        <span class="stat-label" data-fr="Systèmes d'État" data-en="State systems">Systèmes d'État</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="2" data-suffix="+">0+</span>
+        <span class="stat-label" data-fr="Ans d'expérience" data-en="Years experience">Ans d'expérience</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right: visual -->
+  <div class="hero-visual">
+    <div class="hero-orb"></div>
+
+    <div class="hero-img-wrap">
+      <!-- Floating certification cards -->
+      <div class="floating-cards">
+        <!-- Card 1 -->
+        <div class="float-card">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+            <line x1="8" y1="21" x2="16" y2="21"/>
+            <line x1="12" y1="17" x2="12" y2="21"/>
+          </svg>
+          <div>
+            <span class="float-card-label">Certification</span>
+            <span class="float-card-value">PMI CAPM</span>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="float-card">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 20V10"/>
+            <path d="M12 20V4"/>
+            <path d="M6 20v-6"/>
+          </svg>
+          <div>
+            <span class="float-card-label">Certification</span>
+            <span class="float-card-value">Power BI</span>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="float-card">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+          <div>
+            <span class="float-card-label">Partner</span>
+            <span class="float-card-value">Microsoft &amp; AWS</span>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="float-card">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+          <div>
+            <span class="float-card-label">Expérience</span>
+            <span class="float-card-value">2+ Ans</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Profile photo -->
+      <img src="WhatsApp%20Image%202025-04-07%20at%203.05.48%20PM.jpeg" class="hero-img" alt="Samuel Jude Sendzi">
+
+      <!-- Badge -->
+      <div class="hero-badge">
+        <div class="hero-badge-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+          <span class="hero-badge-text">Disponible</span>
+        </div>
+        <p class="hero-badge-sub">Ouvert aux opportunités</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT
+     ============================================================ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <!-- Image -->
+      <div class="about-img-wrap reveal">
+        <div class="about-img-frame">
+          <img src="WhatsApp%20Image%202025-04-07%20at%203.10.16%20PM.jpeg" alt="Samuel Jude Sendzi">
+        </div>
+        <div class="about-img-deco"></div>
+        <div class="about-img-deco2"></div>
+      </div>
+
+      <!-- Text -->
+      <div class="about-text">
+        <p class="section-eyebrow" data-fr="À Propos" data-en="About">À Propos</p>
+        <h2 class="section-title reveal reveal-1">
+          <span data-fr="Architecte de" data-en="Architect of">Architecte de</span>
+          <br><span class="gold" data-fr="systèmes numériques" data-en="digital systems">systèmes numériques</span>
+        </h2>
+
+        <p class="reveal reveal-2" style="color:var(--gray-light);font-size:0.95rem;line-height:1.8;margin-bottom:1.25rem;"
+           data-fr="Ingénieur en Systèmes Numériques, titulaire d'un Master de l'Université Inter-États Cameroun-Congo. Chef de Projet Digital et Consultant en Systèmes d'Information au sein du Cabinet CEIPI, partenaire certifié Microsoft et AWS au Congo-Brazzaville. Je pilote la transformation numérique d'institutions étatiques avec une approche rigoureuse et orientée résultats."
+           data-en="Digital Systems Engineer, MSc graduate from the Inter-State University of Cameroon-Congo. Digital Project Manager and IS Consultant at CEIPI, a certified Microsoft and AWS partner in Congo-Brazzaville. I drive the digital transformation of state institutions with a rigorous, results-oriented approach.">
+          Ingénieur en Systèmes Numériques, titulaire d'un Master de l'Université Inter-États Cameroun-Congo. Chef de Projet Digital et Consultant en Systèmes d'Information au sein du Cabinet CEIPI, partenaire certifié Microsoft et AWS au Congo-Brazzaville. Je pilote la transformation numérique d'institutions étatiques avec une approche rigoureuse et orientée résultats.
+        </p>
+
+        <p class="reveal reveal-3" style="color:var(--gray-light);font-size:0.95rem;line-height:1.8;margin-bottom:1.5rem;"
+           data-fr="Mon expertise couvre le cycle complet : de la conception UML/Merise à la livraison, en passant par la modélisation de données, les pipelines ETL, les tableaux de bord décisionnels et la gestion des risques projet."
+           data-en="My expertise covers the full lifecycle: from UML/Merise design to delivery, through data modelling, ETL pipelines, decision-making dashboards and project risk management.">
+          Mon expertise couvre le cycle complet : de la conception UML/Merise à la livraison, en passant par la modélisation de données, les pipelines ETL, les tableaux de bord décisionnels et la gestion des risques projet.
+        </p>
+
+        <div class="about-location reveal reveal-4">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span data-fr="Brazzaville, République du Congo" data-en="Brazzaville, Republic of Congo">Brazzaville, République du Congo</span>
+        </div>
+
+        <!-- Certifications -->
+        <div class="cert-grid reveal reveal-5">
+          <div class="cert-badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+            Google PM
+          </div>
+          <div class="cert-badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+            PMI CAPM
+          </div>
+          <div class="cert-badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+            Google Data Analytics
+          </div>
+          <div class="cert-badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+            Microsoft Power BI
+          </div>
+          <div class="cert-badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+            IBM Data Analyst
+          </div>
+          <div class="cert-badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+            DeepLearning.AI Data Eng.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Key numbers strip -->
+    <div class="key-numbers reveal">
+      <div class="key-number-item">
+        <div class="key-number-val" data-count="9" data-suffix="+">9+</div>
+        <div class="key-number-label" data-fr="Projets livrés" data-en="Projects delivered">Projets livrés</div>
+      </div>
+      <div class="key-number-item">
+        <div class="key-number-val" data-count="3" data-suffix="">3</div>
+        <div class="key-number-label" data-fr="Systèmes d'État" data-en="State systems">Systèmes d'État</div>
+      </div>
+      <div class="key-number-item">
+        <div class="key-number-val" data-count="2" data-suffix="+">2+</div>
+        <div class="key-number-label" data-fr="Ans d'expérience" data-en="Years experience">Ans d'expérience</div>
+      </div>
+      <div class="key-number-item">
+        <div class="key-number-val" data-count="6" data-suffix="">6</div>
+        <div class="key-number-label" data-fr="Certifications" data-en="Certifications">Certifications</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SKILLS
+     ============================================================ -->
+<section id="skills">
+  <div class="container">
+    <p class="section-eyebrow" data-fr="Compétences" data-en="Skills">Compétences</p>
+    <h2 class="section-title reveal">
+      <span data-fr="Expertise" data-en="Expertise">Expertise</span>
+      <span class="gold" data-fr=" technique" data-en=" technical"> technique</span>
+    </h2>
+    <p class="section-sub reveal reveal-1"
+       data-fr="Un spectre large de compétences couvrant la gestion de projet, la data science, l'architecture SI et le cloud."
+       data-en="A broad spectrum of skills covering project management, data science, IS architecture and cloud.">
+      Un spectre large de compétences couvrant la gestion de projet, la data science, l'architecture SI et le cloud.
+    </p>
+
+    <div class="skills-grid">
+
+      <!-- 1. Gestion de Projet -->
+      <div class="skill-card reveal reveal-1">
+        <div class="skill-card-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+          </svg>
+        </div>
+        <h3 class="skill-card-title" data-fr="Gestion de Projet" data-en="Project Management">Gestion de Projet</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Pilotage end-to-end</span>
+          <span class="skill-tag">Scrum</span>
+          <span class="skill-tag">Kanban</span>
+          <span class="skill-tag">UML / Merise</span>
+          <span class="skill-tag">Cahier des charges</span>
+          <span class="skill-tag">Gestion des risques</span>
+        </div>
+      </div>
+
+      <!-- 2. Data Science & IA -->
+      <div class="skill-card reveal reveal-2">
+        <div class="skill-card-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="4" width="16" height="16" rx="2" ry="2"/>
+            <rect x="9" y="9" width="6" height="6"/>
+            <line x1="9" y1="1" x2="9" y2="4"/>
+            <line x1="15" y1="1" x2="15" y2="4"/>
+            <line x1="9" y1="20" x2="9" y2="23"/>
+            <line x1="15" y1="20" x2="15" y2="23"/>
+            <line x1="20" y1="9" x2="23" y2="9"/>
+            <line x1="20" y1="14" x2="23" y2="14"/>
+            <line x1="1" y1="9" x2="4" y2="9"/>
+            <line x1="1" y1="14" x2="4" y2="14"/>
+          </svg>
+        </div>
+        <h3 class="skill-card-title" data-fr="Data Science &amp; IA" data-en="Data Science &amp; AI">Data Science &amp; IA</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Pandas / NumPy</span>
+          <span class="skill-tag">Scikit-learn</span>
+          <span class="skill-tag">TensorFlow</span>
+          <span class="skill-tag">PyTorch</span>
+          <span class="skill-tag">NLP</span>
+          <span class="skill-tag">Analyse prédictive</span>
+        </div>
+      </div>
+
+      <!-- 3. Business Intelligence -->
+      <div class="skill-card reveal reveal-3">
+        <div class="skill-card-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="20" x2="18" y2="10"/>
+            <line x1="12" y1="20" x2="12" y2="4"/>
+            <line x1="6"  y1="20" x2="6"  y2="14"/>
+          </svg>
+        </div>
+        <h3 class="skill-card-title" data-fr="Business Intelligence" data-en="Business Intelligence">Business Intelligence</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Power BI</span>
+          <span class="skill-tag">Tableau</span>
+          <span class="skill-tag">Metabase</span>
+          <span class="skill-tag">SQL avancé</span>
+          <span class="skill-tag">ETL / Pipelines</span>
+          <span class="skill-tag">Dashboards décisionnels</span>
+        </div>
+      </div>
+
+      <!-- 4. Architecture SI -->
+      <div class="skill-card reveal reveal-4">
+        <div class="skill-card-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+            <polyline points="2 17 12 22 22 17"/>
+            <polyline points="2 12 12 17 22 12"/>
+          </svg>
+        </div>
+        <h3 class="skill-card-title" data-fr="Architecture SI" data-en="IS Architecture">Architecture SI</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">API-first</span>
+          <span class="skill-tag">REST API</span>
+          <span class="skill-tag">Microservices</span>
+          <span class="skill-tag">CQRS</span>
+          <span class="skill-tag">MySQL / PostgreSQL</span>
+          <span class="skill-tag">MongoDB</span>
+        </div>
+      </div>
+
+      <!-- 5. Cloud & Data Eng. -->
+      <div class="skill-card reveal reveal-5">
+        <div class="skill-card-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+          </svg>
+        </div>
+        <h3 class="skill-card-title" data-fr="Cloud &amp; Data Eng." data-en="Cloud &amp; Data Eng.">Cloud &amp; Data Eng.</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">AWS</span>
+          <span class="skill-tag">Azure</span>
+          <span class="skill-tag">Apache Airflow</span>
+          <span class="skill-tag">Apache Spark</span>
+          <span class="skill-tag">Snowflake</span>
+          <span class="skill-tag">Databricks</span>
+          <span class="skill-tag">Delta Lake</span>
+        </div>
+      </div>
+
+      <!-- 6. Dev & DevOps -->
+      <div class="skill-card reveal reveal-6">
+        <div class="skill-card-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"/>
+            <polyline points="8 6 2 12 8 18"/>
+          </svg>
+        </div>
+        <h3 class="skill-card-title" data-fr="Dev &amp; DevOps" data-en="Dev &amp; DevOps">Dev &amp; DevOps</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Git / GitHub</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">GitHub Actions</span>
+          <span class="skill-tag">HTML / CSS</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Postman</span>
+        </div>
+      </div>
+
+    </div><!-- /skills-grid -->
+  </div>
+</section>
+
+<!-- ============================================================
+     EXPERIENCE
+     ============================================================ -->
+<section id="experience">
+  <div class="container">
+    <p class="section-eyebrow" data-fr="Expérience" data-en="Experience">Expérience</p>
+    <h2 class="section-title reveal">
+      <span data-fr="Parcours" data-en="Career">Parcours</span>
+      <span class="gold" data-fr=" professionnel" data-en=" path"> professionnel</span>
+    </h2>
+    <p class="section-sub reveal reveal-1"
+       data-fr="Deux rôles complémentaires au service de la transformation numérique du Congo."
+       data-en="Two complementary roles driving Congo's digital transformation.">
+      Deux rôles complémentaires au service de la transformation numérique du Congo.
+    </p>
+
+    <div class="timeline">
+
+      <!-- Role 1 -->
+      <div class="timeline-item reveal reveal-2">
+        <p class="timeline-date" data-fr="Déc. 2024 → Présent" data-en="Dec. 2024 → Present">Déc. 2024 → Présent</p>
+        <h3 class="timeline-role" data-fr="Chef de Projet &amp; Consultant SI" data-en="Project Manager &amp; IS Consultant">Chef de Projet &amp; Consultant SI</h3>
+        <p class="timeline-company">
+          Cabinet CEIPI
+          <span class="sep"></span>
+          <span data-fr="Brazzaville, Congo" data-en="Brazzaville, Congo">Brazzaville, Congo</span>
+          <span class="sep"></span>
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+            <line x1="7" y1="7" x2="7.01" y2="7"/>
+          </svg>
+          <span style="color:var(--gold);font-size:0.75rem;" data-fr="Partenaire Microsoft &amp; AWS" data-en="Microsoft &amp; AWS Partner">Partenaire Microsoft &amp; AWS</span>
+        </p>
+        <div class="timeline-tasks">
+          <p class="timeline-task" data-fr="Pilotage de projets de digitalisation institutionnelle" data-en="Steering institutional digitalisation projects">Pilotage de projets de digitalisation institutionnelle</p>
+          <p class="timeline-task" data-fr="Conception du système FOUTA (recettes publiques)" data-en="Designing the FOUTA system (public revenues)">Conception du système FOUTA (recettes publiques)</p>
+          <p class="timeline-task" data-fr="Modélisation UML/Merise et cahiers des charges" data-en="UML/Merise modelling and specifications">Modélisation UML/Merise et cahiers des charges</p>
+          <p class="timeline-task" data-fr="Tableaux de bord Power BI et reporting décisionnel" data-en="Power BI dashboards and decision-making reporting">Tableaux de bord Power BI et reporting décisionnel</p>
+          <p class="timeline-task" data-fr="Mise en place de pipelines de données" data-en="Setting up data pipelines">Mise en place de pipelines de données</p>
+        </div>
+      </div>
+
+      <!-- Role 2 -->
+      <div class="timeline-item reveal reveal-3">
+        <p class="timeline-date" data-fr="Déc. 2024 → Présent" data-en="Dec. 2024 → Present">Déc. 2024 → Présent</p>
+        <h3 class="timeline-role" data-fr="Consultant BI — DGTT Congo" data-en="BI Consultant — DGTT Congo">Consultant BI — DGTT Congo</h3>
+        <p class="timeline-company">
+          Direction Générale des Transports Terrestres
+          <span class="sep"></span>
+          <span data-fr="Brazzaville, Congo" data-en="Brazzaville, Congo">Brazzaville, Congo</span>
+        </p>
+        <div class="timeline-tasks">
+          <p class="timeline-task" data-fr="Gestion de projets de digitalisation de l'État" data-en="Managing state digitalisation projects">Gestion de projets de digitalisation de l'État</p>
+          <p class="timeline-task" data-fr="Collecte et formalisation des besoins métier" data-en="Gathering and formalising business requirements">Collecte et formalisation des besoins métier</p>
+          <p class="timeline-task" data-fr="Suivi du développement et du déploiement des systèmes" data-en="Overseeing system development and deployment">Suivi du développement et du déploiement des systèmes</p>
+          <p class="timeline-task" data-fr="Coordination des équipes techniques et fonctionnelles" data-en="Coordinating technical and functional teams">Coordination des équipes techniques et fonctionnelles</p>
+        </div>
+      </div>
+
+    </div><!-- /timeline -->
+  </div>
+</section>
+
+<!-- ============================================================
+     PROJECTS
+     ============================================================ -->
+<section id="projects">
+  <div class="container">
+    <p class="section-eyebrow" data-fr="Projets" data-en="Projects">Projets</p>
+    <h2 class="section-title reveal">
+      <span data-fr="Réalisations" data-en="Selected">Réalisations</span>
+      <span class="gold" data-fr=" marquantes" data-en=" work"> marquantes</span>
+    </h2>
+    <p class="section-sub reveal reveal-1"
+       data-fr="Des systèmes d'État aux projets data personnels, une sélection représentative."
+       data-en="From state systems to personal data projects, a representative selection.">
+      Des systèmes d'État aux projets data personnels, une sélection représentative.
+    </p>
+
+    <!-- Tabs -->
+    <div class="projects-tabs reveal reveal-2">
+      <button class="tab-btn active" data-tab="institutional" data-fr="Institutionnel" data-en="Institutional">Institutionnel</button>
+      <button class="tab-btn"        data-tab="personal"      data-fr="Personnel"      data-en="Personal">Personnel</button>
+    </div>
+
+    <!-- Tab: Institutional -->
+    <div class="tab-panel active" id="tab-institutional">
+      <div class="projects-grid">
+
+        <!-- ZéroCash -->
+        <div class="project-card reveal reveal-1">
+          <div class="project-card-inner">
+            <div class="project-preview project-preview-institutional">
+              <div class="project-preview-grid"></div>
+              <div class="project-preview-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="5" width="20" height="14" rx="2"/>
+                  <line x1="2" y1="10" x2="22" y2="10"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type-badge" data-fr="DGTT — Mobile Money" data-en="DGTT — Mobile Money">DGTT — Mobile Money</p>
+              <h3 class="project-title">ZéroCash</h3>
+              <p class="project-desc"
+                 data-fr="Système de paiement Mobile Money pour la DGTT Congo. Digitalisation des encaissements de la Direction Générale des Transports Terrestres."
+                 data-en="Mobile Money payment system for DGTT Congo. Digitalisation of collections for the General Directorate of Land Transport.">
+                Système de paiement Mobile Money pour la DGTT Congo. Digitalisation des encaissements de la Direction Générale des Transports Terrestres.
+              </p>
+              <div class="project-tech">
+                <span>Mobile Money</span><span>API REST</span><span>UML/Merise</span><span>MySQL</span>
+              </div>
+              <a href="https://github.com/samueljude25" target="_blank" rel="noopener" class="project-link">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+                <span data-fr="Voir sur GitHub" data-en="View on GitHub">Voir sur GitHub</span>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PC-CG SUPILA -->
+        <div class="project-card reveal reveal-2">
+          <div class="project-card-inner">
+            <div class="project-preview project-preview-institutional">
+              <div class="project-preview-grid"></div>
+              <div class="project-preview-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type-badge" data-fr="DGTT — Permis &amp; Carte Grise" data-en="DGTT — License &amp; Registration">DGTT — Permis &amp; Carte Grise</p>
+              <h3 class="project-title">PC-CG SUPILA</h3>
+              <p class="project-desc"
+                 data-fr="Système de gestion des Permis de Conduire et Cartes Grises. Digitalisation complète du processus d'immatriculation des véhicules et d'attribution des permis."
+                 data-en="Management system for driving licences and vehicle registrations. Complete digitalisation of the registration and licence-issuing process.">
+                Système de gestion des Permis de Conduire et Cartes Grises. Digitalisation complète du processus d'immatriculation des véhicules et d'attribution des permis.
+              </p>
+              <div class="project-tech">
+                <span>MySQL</span><span>Power BI</span><span>UML</span><span>API REST</span><span>Merise</span>
+              </div>
+              <a href="https://github.com/samueljude25" target="_blank" rel="noopener" class="project-link">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+                <span data-fr="Voir sur GitHub" data-en="View on GitHub">Voir sur GitHub</span>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- FOUTA -->
+        <div class="project-card reveal reveal-3">
+          <div class="project-card-inner">
+            <div class="project-preview project-preview-institutional">
+              <div class="project-preview-grid"></div>
+              <div class="project-preview-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="1" x2="12" y2="23"/>
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type-badge" data-fr="CEIPI — Recettes publiques" data-en="CEIPI — Public revenues">CEIPI — Recettes publiques</p>
+              <h3 class="project-title">FOUTA</h3>
+              <p class="project-desc"
+                 data-fr="Système de gestion des recettes publiques. Conception et pilotage d'une solution complète de traçabilité et collecte des revenus de l'État."
+                 data-en="Public revenue management system. Design and management of a complete state revenue tracking and collection solution.">
+                Système de gestion des recettes publiques. Conception et pilotage d'une solution complète de traçabilité et collecte des revenus de l'État.
+              </p>
+              <div class="project-tech">
+                <span>UML/Merise</span><span>Power BI</span><span>ETL</span><span>PostgreSQL</span>
+              </div>
+              <a href="https://github.com/samueljude25" target="_blank" rel="noopener" class="project-link">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+                <span data-fr="Voir sur GitHub" data-en="View on GitHub">Voir sur GitHub</span>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCAB Présence -->
+        <div class="project-card reveal reveal-4">
+          <div class="project-card-inner">
+            <div class="project-preview project-preview-institutional">
+              <div class="project-preview-grid"></div>
+              <div class="project-preview-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type-badge" data-fr="CEIPI — Gestion RH" data-en="CEIPI — HR Management">CEIPI — Gestion RH</p>
+              <h3 class="project-title">SCAB Présence</h3>
+              <p class="project-desc"
+                 data-fr="Système de gestion des présences et des congés du personnel. Interface intuitive et reporting automatisé pour la Direction des Ressources Humaines."
+                 data-en="Staff attendance and leave management system. Intuitive interface and automated reporting for the HR Department.">
+                Système de gestion des présences et des congés du personnel. Interface intuitive et reporting automatisé pour la Direction des Ressources Humaines.
+              </p>
+              <div class="project-tech">
+                <span>Node.js</span><span>MySQL</span><span>Power BI</span><span>REST API</span>
+              </div>
+              <a href="https://github.com/samueljude25" target="_blank" rel="noopener" class="project-link">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+                <span data-fr="Voir sur GitHub" data-en="View on GitHub">Voir sur GitHub</span>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div><!-- /tab-institutional -->
+
+    <!-- Tab: Personal -->
+    <div class="tab-panel" id="tab-personal">
+      <div class="projects-grid">
+
+        <!-- ETL Pipeline -->
+        <div class="project-card reveal reveal-1">
+          <div class="project-card-inner">
+            <div class="project-preview project-preview-etl">
+              <div class="project-preview-grid"></div>
+              <div class="project-preview-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type-badge">Data Engineering</p>
+              <h3 class="project-title" data-fr="Pipeline ETL Data Engineering" data-en="Data Engineering ETL Pipeline">Pipeline ETL Data Engineering</h3>
+              <p class="project-desc"
+                 data-fr="Pipeline de traitement de données de bout en bout. Ingestion, transformation et chargement automatisés via Apache Airflow et Spark."
+                 data-en="End-to-end data processing pipeline. Automated ingestion, transformation and loading via Apache Airflow and Spark.">
+                Pipeline de traitement de données de bout en bout. Ingestion, transformation et chargement automatisés via Apache Airflow et Spark.
+              </p>
+              <div class="project-tech">
+                <span>Python</span><span>Airflow</span><span>Spark</span><span>Snowflake</span><span>Docker</span>
+              </div>
+              <a href="https://github.com/samueljude25" target="_blank" rel="noopener" class="project-link">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+                <span data-fr="Voir sur GitHub" data-en="View on GitHub">Voir sur GitHub</span>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ML Scoring -->
+        <div class="project-card reveal reveal-2">
+          <div class="project-card-inner">
+            <div class="project-preview project-preview-ml">
+              <div class="project-preview-grid"></div>
+              <div class="project-preview-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="2" y1="12" x2="22" y2="12"/>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type-badge">Machine Learning</p>
+              <h3 class="project-title" data-fr="ML Scoring Crédit" data-en="ML Credit Scoring">ML Scoring Crédit</h3>
+              <p class="project-desc"
+                 data-fr="Modèle de scoring crédit basé sur des techniques de Machine Learning (XGBoost, Random Forest). Analyse prédictive du risque de défaut de paiement."
+                 data-en="Credit scoring model based on Machine Learning techniques (XGBoost, Random Forest). Predictive analysis of default risk.">
+                Modèle de scoring crédit basé sur des techniques de Machine Learning (XGBoost, Random Forest). Analyse prédictive du risque de défaut de paiement.
+              </p>
+              <div class="project-tech">
+                <span>Python</span><span>Scikit-learn</span><span>XGBoost</span><span>Pandas</span><span>MLflow</span>
+              </div>
+              <a href="https://github.com/samueljude25" target="_blank" rel="noopener" class="project-link">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+                <span data-fr="Voir sur GitHub" data-en="View on GitHub">Voir sur GitHub</span>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- NLP Feedback -->
+        <div class="project-card reveal reveal-3">
+          <div class="project-card-inner">
+            <div class="project-preview project-preview-nlp">
+              <div class="project-preview-grid"></div>
+              <div class="project-preview-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type-badge">NLP / IA</p>
+              <h3 class="project-title" data-fr="NLP Analyse Feedback" data-en="NLP Feedback Analysis">NLP Analyse Feedback</h3>
+              <p class="project-desc"
+                 data-fr="Système d'analyse de sentiments et de classification automatique des retours clients. Traitement du langage naturel et visualisation des tendances."
+                 data-en="Sentiment analysis and automatic customer feedback classification system. Natural language processing and trend visualisation.">
+                Système d'analyse de sentiments et de classification automatique des retours clients. Traitement du langage naturel et visualisation des tendances.
+              </p>
+              <div class="project-tech">
+                <span>Python</span><span>BERT</span><span>spaCy</span><span>Transformers</span><span>Dash</span>
+              </div>
+              <a href="https://github.com/samueljude25" target="_blank" rel="noopener" class="project-link">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+                <span data-fr="Voir sur GitHub" data-en="View on GitHub">Voir sur GitHub</span>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dashboard BI -->
+        <div class="project-card reveal reveal-4">
+          <div class="project-card-inner">
+            <div class="project-preview project-preview-bi">
+              <div class="project-preview-grid"></div>
+              <div class="project-preview-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                  <line x1="3" y1="9" x2="21" y2="9"/>
+                  <line x1="3" y1="15" x2="21" y2="15"/>
+                  <line x1="9" y1="9" x2="9" y2="21"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-type-badge">Business Intelligence</p>
+              <h3 class="project-title" data-fr="Dashboard BI Formation" data-en="BI Training Dashboard">Dashboard BI Formation</h3>
+              <p class="project-desc"
+                 data-fr="Tableau de bord décisionnel pour le suivi des formations professionnelles. KPIs clés, visualisations interactives et reporting automatisé."
+                 data-en="Decision-making dashboard for tracking professional training. Key KPIs, interactive visualisations and automated reporting.">
+                Tableau de bord décisionnel pour le suivi des formations professionnelles. KPIs clés, visualisations interactives et reporting automatisé.
+              </p>
+              <div class="project-tech">
+                <span>Power BI</span><span>SQL</span><span>Python</span><span>ETL</span>
+              </div>
+              <a href="https://github.com/samueljude25" target="_blank" rel="noopener" class="project-link">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+                <span data-fr="Voir sur GitHub" data-en="View on GitHub">Voir sur GitHub</span>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div><!-- /tab-personal -->
+
+  </div>
+</section>
+
+<!-- ============================================================
+     TOOLS
+     ============================================================ -->
+<section id="tools">
+  <div class="container">
+    <p class="section-eyebrow" data-fr="Outils" data-en="Tools">Outils</p>
+    <h2 class="section-title reveal">
+      <span data-fr="Stack" data-en="Tech">Stack</span>
+      <span class="gold" data-fr=" technique" data-en=" stack"> technique</span>
+    </h2>
+    <p class="section-sub reveal reveal-1"
+       data-fr="Les technologies et outils que j'utilise au quotidien pour concevoir, développer et analyser."
+       data-en="The technologies and tools I use daily to design, develop and analyse.">
+      Les technologies et outils que j'utilise au quotidien pour concevoir, développer et analyser.
+    </p>
+
+    <div class="tools-categories reveal reveal-2">
+
+      <div>
+        <p class="tools-category-title" data-fr="Gestion de Projet" data-en="Project Management">Gestion de Projet</p>
+        <div class="tools-row">
+          <span class="tool-item">Jira</span>
+          <span class="tool-item">Trello</span>
+          <span class="tool-item">Notion</span>
+          <span class="tool-item">Confluence</span>
+          <span class="tool-item">MS Project</span>
+          <span class="tool-item">Miro</span>
+          <span class="tool-item">Lucidchart</span>
+        </div>
+      </div>
+
+      <div>
+        <p class="tools-category-title">Data &amp; Analytics</p>
+        <div class="tools-row">
+          <span class="tool-item">Power BI</span>
+          <span class="tool-item">Tableau</span>
+          <span class="tool-item">Metabase</span>
+          <span class="tool-item">Pandas</span>
+          <span class="tool-item">NumPy</span>
+          <span class="tool-item">Jupyter</span>
+          <span class="tool-item">Apache Airflow</span>
+          <span class="tool-item">Apache Spark</span>
+        </div>
+      </div>
+
+      <div>
+        <p class="tools-category-title">Cloud &amp; Infrastructure</p>
+        <div class="tools-row">
+          <span class="tool-item">AWS</span>
+          <span class="tool-item">Azure</span>
+          <span class="tool-item">Snowflake</span>
+          <span class="tool-item">Databricks</span>
+          <span class="tool-item">Delta Lake</span>
+          <span class="tool-item">Docker</span>
+          <span class="tool-item">GitHub Actions</span>
+        </div>
+      </div>
+
+      <div>
+        <p class="tools-category-title">Dev &amp; API</p>
+        <div class="tools-row">
+          <span class="tool-item">Python</span>
+          <span class="tool-item">Node.js</span>
+          <span class="tool-item">MySQL</span>
+          <span class="tool-item">PostgreSQL</span>
+          <span class="tool-item">MongoDB</span>
+          <span class="tool-item">Postman</span>
+          <span class="tool-item">Git / GitHub</span>
+          <span class="tool-item">VS Code</span>
+        </div>
+      </div>
+
+      <div>
+        <p class="tools-category-title">IA / ML</p>
+        <div class="tools-row">
+          <span class="tool-item">Scikit-learn</span>
+          <span class="tool-item">TensorFlow</span>
+          <span class="tool-item">PyTorch</span>
+          <span class="tool-item">Hugging Face</span>
+          <span class="tool-item">MLflow</span>
+          <span class="tool-item">spaCy</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT
+     ============================================================ -->
+<section id="contact">
+  <div class="container">
+    <p class="section-eyebrow" data-fr="Contact" data-en="Contact">Contact</p>
+    <h2 class="section-title reveal">
+      <span data-fr="Travaillons" data-en="Let's work">Travaillons</span>
+      <span class="gold" data-fr=" ensemble" data-en=" together"> ensemble</span>
+    </h2>
+
+    <div class="contact-grid">
+      <!-- Left: info -->
+      <div>
+        <p class="contact-intro reveal reveal-1"
+           data-fr="Je suis ouvert aux opportunités professionnelles, collaborations et projets innovants. N'hésitez pas à me contacter pour échanger."
+           data-en="I am open to professional opportunities, collaborations and innovative projects. Feel free to reach out.">
+          Je suis ouvert aux opportunités professionnelles, collaborations et projets innovants. N'hésitez pas à me contacter pour échanger.
+        </p>
+
+        <div class="contact-items">
+
+          <div class="contact-item reveal reveal-2">
+            <div class="contact-item-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <div>
+              <p class="contact-item-label">Email</p>
+              <p class="contact-item-value"><a href="mailto:judesendzi25@gmail.com">judesendzi25@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item reveal reveal-3">
+            <div class="contact-item-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.06 6.06l.94-.93a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <div>
+              <p class="contact-item-label" data-fr="Téléphone" data-en="Phone">Téléphone</p>
+              <p class="contact-item-value"><a href="tel:+242064970870">+242 064 970 870</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item reveal reveal-4">
+            <div class="contact-item-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <p class="contact-item-label" data-fr="Localisation" data-en="Location">Localisation</p>
+              <p class="contact-item-value">Brazzaville, Congo</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="contact-socials reveal reveal-5">
+          <a href="https://www.linkedin.com/in/samuel-jude-sendzi" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+          <a href="https://github.com/samueljude25" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: form -->
+      <div class="reveal reveal-2">
+        <form class="contact-form" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label for="contact-name" data-fr="Votre nom" data-en="Your name">Votre nom</label>
+            <input type="text" id="contact-name" name="name" placeholder="Samuel Jude Sendzi" required>
+          </div>
+          <div class="form-group">
+            <label for="contact-email">Email</label>
+            <input type="email" id="contact-email" name="email" placeholder="vous@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="contact-subject" data-fr="Sujet" data-en="Subject">Sujet</label>
+            <input type="text" id="contact-subject" name="subject" placeholder="Collaboration / Opportunité / Projet">
+          </div>
+          <div class="form-group">
+            <label for="contact-msg" data-fr="Message" data-en="Message">Message</label>
+            <textarea id="contact-msg" name="message" placeholder="Votre message..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"/>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+            <span data-fr="Envoyer le message" data-en="Send message">Envoyer le message</span>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+
+<!-- CITY BANNER -->
+<div class="city-banner">
+  <img src="Quartier_OCH.jpg" alt="Brazzaville" class="city-banner-img">
+  <div class="city-banner-overlay">
+    <div class="city-banner-text">
+      <div class="city-banner-title">BRAZZAVILLE</div>
+      <div class="city-banner-sub">CONGO · AFRIQUE CENTRALE</div>
+    </div>
+  </div>
+</div>
+
+     ============================================================ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-logo">SJS</span>
+      <p class="footer-copy">
+        &copy; 2025 Samuel Jude Sendzi — <span data-fr="Tous droits réservés" data-en="All rights reserved">Tous droits réservés</span>
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/samueljude25" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/samuel-jude-sendzi" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+/* ── UTILS ── */
+const $ = (s, ctx = document) => ctx.querySelector(s);
+const $$ = (s, ctx = document) => [...ctx.querySelectorAll(s)];
+
+/* ── CURRENT LANGUAGE ── */
+let currentLang = 'fr';
+
+/* ── LANGUAGE SWITCH ── */
+function applyLang(lang) {
+  currentLang = lang;
+  $$('[data-fr]').forEach(el => {
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+      if (el.hasAttribute('placeholder')) {
+        // placeholder not translated here for simplicity
+      }
+    } else {
+      el.textContent = el.getAttribute(`data-${lang}`) || el.textContent;
+    }
+  });
+  $$('.lang-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.lang === lang);
+  });
+}
+
+$$('.lang-btn').forEach(btn => {
+  btn.addEventListener('click', () => applyLang(btn.dataset.lang));
+});
+
+/* ── PROGRESS BAR ── */
+const progressBar = $('#progress-bar');
+window.addEventListener('scroll', () => {
+  const scrollTop  = window.scrollY;
+  const docHeight  = document.documentElement.scrollHeight - window.innerHeight;
+  const progress   = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+  progressBar.style.width = progress + '%';
+}, { passive: true });
+
+/* ── CURSOR GLOW (desktop only) ── */
+const cursorGlow = $('#cursorGlow');
+if (window.innerWidth > 1024) {
+  document.addEventListener('mousemove', e => {
+    cursorGlow.style.left = e.clientX + 'px';
+    cursorGlow.style.top  = e.clientY + 'px';
+  }, { passive: true });
+  document.addEventListener('mouseleave', () => { cursorGlow.style.opacity = '0'; });
+  document.addEventListener('mouseenter', () => { cursorGlow.style.opacity = '1'; });
+} else {
+  cursorGlow.style.display = 'none';
+}
+
+/* ── NAV SCROLL & ACTIVE ── */
+const navbar = $('#navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 60);
+}, { passive: true });
+
+// Intersection observer for active nav links
+const sections = $$('section[id]');
+const navAnchors = $$('.nav-links a[href^="#"]');
+
+const sectionObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navAnchors.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+      });
+    }
+  });
+}, { threshold: 0.35 });
+
+sections.forEach(s => sectionObserver.observe(s));
+
+/* ── HAMBURGER / MOBILE DRAWER ── */
+const hamburger = $('#hamburger');
+const navDrawer  = $('#navDrawer');
+
+hamburger.addEventListener('click', () => {
+  const isOpen = hamburger.classList.toggle('open');
+  navDrawer.classList.toggle('open', isOpen);
+  document.body.style.overflow = isOpen ? 'hidden' : '';
+});
+
+// Close drawer on link click
+$$('.nav-drawer a').forEach(a => {
+  a.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    navDrawer.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+});
+
+/* ── TYPEWRITER EFFECT ── */
+const typewriterEl = $('#typewriterEl');
+const phrases = {
+  fr: "Building Africa's digital future, one system at a time.",
+  en: "Building Africa's digital future, one system at a time."
+};
+
+function typewrite(text, el, speed = 38) {
+  el.textContent = '';
+  // Add cursor span
+  const cursor = document.createElement('span');
+  cursor.className = 'typewriter-cursor';
+  el.appendChild(cursor);
+
+  let i = 0;
+  function type() {
+    if (i < text.length) {
+      el.insertBefore(document.createTextNode(text[i]), cursor);
+      i++;
+      setTimeout(type, speed + Math.random() * 20);
+    }
+  }
+  type();
+}
+
+// Start typewriter after short delay
+setTimeout(() => typewrite(phrases[currentLang], typewriterEl), 800);
+
+/* ── COUNTER ANIMATION ── */
+function animateCounter(el) {
+  const target = parseInt(el.dataset.count, 10);
+  const suffix = el.dataset.suffix || '';
+  const duration = 1600;
+  const start = performance.now();
+
+  function update(now) {
+    const elapsed = now - start;
+    const progress = Math.min(elapsed / duration, 1);
+    // Ease out cubic
+    const eased = 1 - Math.pow(1 - progress, 3);
+    const current = Math.floor(eased * target);
+    el.textContent = current + suffix;
+    if (progress < 1) requestAnimationFrame(update);
+    else el.textContent = target + suffix;
+  }
+  requestAnimationFrame(update);
+}
+
+/* ── SCROLL REVEAL + COUNTER TRIGGER ── */
+const revealEls   = $$('.reveal');
+const counterEls  = $$('[data-count]');
+const triggeredCounters = new Set();
+
+const revealObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+revealEls.forEach(el => revealObserver.observe(el));
+
+const counterObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting && !triggeredCounters.has(entry.target)) {
+      triggeredCounters.add(entry.target);
+      animateCounter(entry.target);
+      counterObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.5 });
+
+counterEls.forEach(el => counterObserver.observe(el));
+
+/* ── PARALLAX (hero grid & bg) ── */
+const heroGrid = $('#heroGrid');
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  if (heroGrid) heroGrid.style.transform = `translateY(${y * 0.18}px)`;
+}, { passive: true });
+
+/* ── SKILL CARD 3D TILT ── */
+$$('.skill-card').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const rect = card.getBoundingClientRect();
+    const cx = rect.left + rect.width  / 2;
+    const cy = rect.top  + rect.height / 2;
+    const dx = (e.clientX - cx) / (rect.width  / 2);
+    const dy = (e.clientY - cy) / (rect.height / 2);
+    const maxTilt = 5;
+    card.style.transform = `perspective(800px) rotateY(${dx * maxTilt}deg) rotateX(${-dy * maxTilt}deg) scale(1.02)`;
+  });
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = '';
+  });
+});
+
+/* ── PROJECT TABS ── */
+$$('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    // Active button
+    $$('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    // Show panel
+    const target = btn.dataset.tab;
+    $$('.tab-panel').forEach(p => p.classList.remove('active'));
+    const panel = $(`#tab-${target}`);
+    if (panel) {
+      panel.classList.add('active');
+      // Re-trigger reveal for newly visible cards
+      $$('.reveal', panel).forEach(el => {
+        if (!el.classList.contains('visible')) {
+          revealObserver.observe(el);
+        }
+      });
+    }
+  });
+});
+
+/* ── CONTACT FORM ── */
+function handleFormSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button[type="submit"]');
+  const originalHTML = btn.innerHTML;
+  btn.innerHTML = `
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12"/>
+    </svg>
+    <span>${currentLang === 'fr' ? 'Message envoyé !' : 'Message sent!'}</span>
+  `;
+  btn.style.background = '#2d6a4f';
+  btn.style.pointerEvents = 'none';
+  setTimeout(() => {
+    btn.innerHTML = originalHTML;
+    btn.style.background = '';
+    btn.style.pointerEvents = '';
+    e.target.reset();
+  }, 3500);
+}
+
+/* ── SMOOTH SCROLL FOR ANCHOR LINKS ── */
+$$('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.getElementById(a.getAttribute('href').slice(1));
+    if (target) {
+      e.preventDefault();
+      const navH = navbar.offsetHeight;
+      const top  = target.getBoundingClientRect().top + window.scrollY - navH - 8;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
